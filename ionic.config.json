@@ -1,0 +1,7 @@
+{
+  "name": "swimtrack",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
