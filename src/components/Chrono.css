@@ -1,0 +1,29 @@
+.chrono-card {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  text-align: center;
+}
+
+.chrono-content {
+  padding: 30px 20px;
+}
+
+.chrono-time {
+  font-size: 56px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.chrono-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.chrono-buttons ion-button {
+  width: 64px;
+  height: 64px;
+  --border-radius: 50%;
+  font-size: 22px;
+}

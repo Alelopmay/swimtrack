@@ -1,0 +1,390 @@
+
+/* =====================================
+   PANTALLA MEET - AISLAMIENTO IONIC
+===================================== */
+
+.meet-page {
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+}
+
+.meet-content {
+    --background: #ffffff;
+    --overflow: auto;
+}
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+
+.meet-container {
+    width: 100%;
+    max-width: none;
+    min-height: 100%;
+    margin: 0;
+    padding: 25px 30px;
+    box-sizing: border-box;
+
+    font-family: "Inter", sans-serif;
+    background: #ffffff;
+
+    overflow: visible;
+}
+
+/* =====================================
+   MENSAJES
+===================================== */
+
+.meet-message {
+    padding: 30px;
+    text-align: center;
+    font-size: 18px;
+    color: #0d5fa8;
+}
+
+.no-results {
+    padding: 25px;
+    margin: 20px 0;
+    text-align: center;
+    background: #eef7ff;
+    border-radius: 12px;
+    color: #0d5fa8;
+    font-weight: 600;
+}
+
+.meet-results-info {
+    margin: 15px 0 25px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* =====================================
+   TÍTULO PRINCIPAL
+===================================== */
+
+.meet-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #0a4a7a;
+
+    border-bottom: 3px solid #0d5fa8;
+    padding-bottom: 10px;
+
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   BARRA DE FILTROS
+===================================== */
+
+.filters-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.filters-bar input,
+.filters-bar select {
+    min-height: 40px;
+    padding: 8px 12px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #1e293b;
+
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.filters-bar input {
+    flex: 1 1 200px;
+    min-width: 150px;
+}
+
+.filters-bar select {
+    flex: 0 1 170px;
+}
+
+.filters-bar input:focus,
+.filters-bar select:focus {
+    border-color: #0d5fa8;
+    box-shadow: 0 0 0 2px rgba(13, 95, 168, 0.12);
+}
+
+/* =====================================
+   BOTÓN GANADORES
+===================================== */
+
+.winner-button {
+    min-height: 40px;
+    padding: 8px 16px;
+
+    border: 2px solid #0d5fa8;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #0d5fa8;
+
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.winner-button:hover,
+.winner-button.active {
+    background: #0d5fa8;
+    color: #ffffff;
+}
+
+/* =====================================
+   BOTONES EXPORTACIÓN
+===================================== */
+
+.export-button {
+    min-height: 40px;
+    padding: 8px 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #002147;
+    color: #ffffff;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.export-button:hover {
+    background: #004080;
+}
+
+/* =====================================
+   SECCIONES DE PRUEBAS
+===================================== */
+
+.event-section {
+    width: 100%;
+    margin-bottom: 45px;
+    box-sizing: border-box;
+}
+
+.event-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0d5fa8;
+
+    margin-bottom: 12px;
+    padding: 12px 15px;
+
+    background: #eef7ff;
+    border-left: 5px solid #0d5fa8;
+    border-radius: 6px;
+}
+
+/* =====================================
+   CONTENEDOR DE TABLAS
+===================================== */
+
+.table-wrapper {
+    width: 100%;
+    max-width: 100%;
+
+    overflow-x: auto;
+    overflow-y: visible;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+
+    -webkit-overflow-scrolling: touch;
+
+    /* Permite desplazamiento horizontal de tablas */
+    touch-action: pan-x pan-y;
+}
+
+/* =====================================
+   TABLA RESULTADOS
+===================================== */
+
+.results-table {
+    width: 100%;
+    min-width: 850px;
+
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+/* CABECERA */
+
+.results-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+
+    background: #0d5fa8;
+    color: #ffffff;
+
+    padding: 13px 12px;
+
+    text-align: left;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+/* CELDAS */
+
+.results-table td {
+    padding: 11px 12px;
+
+    border-bottom: 1px solid #e2eaf2;
+
+    white-space: nowrap;
+    color: #334155;
+}
+
+/* PRIMERA COLUMNA */
+
+.results-table td:first-child {
+    font-weight: 700;
+    color: #0d5fa8;
+}
+
+/* NOMBRE NADADOR */
+
+.swimmer-name {
+    font-weight: 600;
+    color: #1e293b !important;
+}
+
+/* TIEMPO */
+
+.swimmer-time {
+    font-family: monospace;
+    font-weight: 600;
+}
+
+/* HOVER */
+
+.results-table tbody tr:hover {
+    background: #f3f8ff;
+}
+
+/* ÚLTIMA FILA */
+
+.results-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =====================================
+   DESCALIFICADOS
+===================================== */
+
+.results-table tbody tr.dq-row {
+    background: #fff5f5;
+}
+
+.results-table tbody tr.dq-row td {
+    color: #b91c1c;
+}
+
+/* =====================================
+   RESPONSIVE - TABLETS
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .meet-container {
+        padding: 20px;
+    }
+
+    .meet-title {
+        font-size: 28px;
+    }
+
+    .filters-bar {
+        gap: 10px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE - MÓVILES
+===================================== */
+
+@media (max-width: 768px) {
+
+    .meet-container {
+        padding: 15px;
+    }
+
+    .meet-title {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .filters-bar {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .filters-bar input,
+    .filters-bar select,
+    .filters-bar button {
+        width: 100%;
+        min-height: 42px;
+        flex: none;
+    }
+
+    .event-title {
+        font-size: 16px;
+    }
+
+    .results-table {
+        font-size: 12px;
+        min-width: 750px;
+    }
+
+    .results-table th,
+    .results-table td {
+        padding: 9px 10px;
+    }
+
+    .meet-results-info {
+        font-size: 12px;
+    }
+}
+
+/* =====================================
+   MÓVILES PEQUEÑOS
+===================================== */
+
+@media (max-width: 400px) {
+
+    .meet-container {
+        padding: 10px;
+    }
+
+    .meet-title {
+        font-size: 21px;
+    }
+
+    .event-title {
+        font-size: 15px;
+    }
+
+}

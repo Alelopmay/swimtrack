@@ -1,0 +1,381 @@
+
+/* =====================================================
+   PÁGINA GENERAL
+===================================================== */
+
+.tab3-page {
+    --ion-background-color: transparent;
+}
+
+.pool-bg {
+    --background: transparent;
+    background: linear-gradient(180deg, #003063 0%, #00162d 100%);
+    min-height: 100%;
+}
+
+/* =====================================================
+   CABECERA
+===================================================== */
+
+.tab3-toolbar {
+    --background: #002147;
+    --color: #ffffff;
+}
+
+.tab3-toolbar ion-title {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* =====================================================
+   CARGANDO
+===================================================== */
+
+.tab3-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 15px;
+    color: #ffffff;
+}
+
+.tab3-center ion-spinner {
+    width: 40px;
+    height: 40px;
+    color: #ffffff;
+}
+
+.loading-text {
+    margin-top: 12px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+/* =====================================================
+   CONTENEDOR DE FILTROS
+===================================================== */
+
+.tab3-filter-container {
+    max-width: 1100px;
+    margin: 10px auto 25px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+.tab3-filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.tab3-filter-header h2 {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.tab3-filter-header p {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 13px;
+    margin: 0;
+}
+
+.tab3-clear-button {
+    --color: #ffffff;
+    font-weight: 600;
+}
+
+/* =====================================================
+   SELECTORES
+===================================================== */
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.tab3-filter-item {
+    --background: rgba(255, 255, 255, 0.13);
+    --color: #ffffff;
+    --border-color: rgba(255, 255, 255, 0.55);
+    --inner-border-width: 0;
+    --highlight-color-focused: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tab3-filter-item ion-label {
+    color: #ffffff !important;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.tab3-filter-item ion-select {
+    width: 100%;
+    max-width: 100%;
+    color: #ffffff !important;
+    --color: #ffffff;
+    --placeholder-color: #ffffff;
+    --placeholder-opacity: 1;
+    font-weight: 600;
+}
+
+.tab3-filter-item ion-select::part(text) {
+    color: #ffffff;
+}
+
+.tab3-filter-item ion-select::part(icon) {
+    color: #ffffff;
+    opacity: 1;
+}
+
+/* =====================================================
+   RESULTADOS
+===================================================== */
+
+.tab3-results-header {
+    max-width: 1100px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.tab3-results-header h2 {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.tab3-results-count {
+    color: #ffffff;
+    background: rgba(29, 161, 255, 0.25);
+    border: 1px solid rgba(29, 161, 255, 0.55);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* =====================================================
+   GRID DE TARJETAS
+===================================================== */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    max-width: 1100px;
+    max-height: calc(100vh - 360px);
+    overflow-y: auto;
+
+    margin: 0 auto;
+    padding: 4px 7px 25px 4px;
+
+    scrollbar-width: thin;
+    scrollbar-color: #1da1ff transparent;
+}
+
+/* SCROLL WEBKIT */
+
+.events-grid::-webkit-scrollbar {
+    width: 6px;
+}
+
+.events-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.events-grid::-webkit-scrollbar-thumb {
+    background: #1da1ff;
+    border-radius: 10px;
+}
+
+/* =====================================================
+   TARJETAS
+===================================================== */
+
+.event-card {
+    margin: 0;
+    border-radius: 16px;
+    background: #ffffff !important;
+    border-left: 6px solid #1da1ff;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.35);
+}
+
+.event-card-content {
+    padding: 20px;
+}
+
+/* =====================================================
+   TÍTULO DE TARJETA
+===================================================== */
+
+.event-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.event-title ion-icon {
+    color: #0077cc;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.event-title h3 {
+    color: #002147;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* =====================================================
+   INFORMACIÓN DE TARJETA
+===================================================== */
+
+.event-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.event-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.event-info strong {
+    color: #002147;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.event-info span {
+    color: #333333;
+    font-size: 14px;
+}
+
+/* PIE DE TARJETA */
+
+.tab3-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #e5eaf0;
+    color: #0066ad;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.tab3-card-footer span {
+    font-size: 20px;
+}
+
+/* =====================================================
+   SIN RESULTADOS
+===================================================== */
+
+.no-results {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+}
+
+.no-results ion-icon {
+    font-size: 42px;
+    color: #1da1ff;
+}
+
+.no-results h3 {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.no-results p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.tab3-error-card {
+    max-width: 650px;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (min-width: 700px) {
+    .filters {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .events-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1200px) {
+    .events-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .tab3-filter-container {
+        padding: 15px;
+    }
+
+    .tab3-filter-header h2 {
+        font-size: 17px;
+    }
+
+    .tab3-results-header h2 {
+        font-size: 17px;
+    }
+
+    .event-card-content {
+        padding: 17px;
+    }
+
+    .event-title h3 {
+        font-size: 16px;
+    }
+}

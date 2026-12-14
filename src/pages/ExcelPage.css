@@ -1,0 +1,170 @@
+/* =========================
+   VARIABLES (EXCEL 365)
+========================= */
+.excel-page {
+    --excel-bg: #f3f2f1;                /* Fondo Excel */
+    --excel-card-bg: #ffffff;
+    --excel-primary: #217346;           /* Verde Excel oficial */
+    --excel-primary-soft: #e6f2ec;
+    --excel-primary-hover: #1b5e3c;
+    --excel-text: #323130;
+    --excel-muted: #605e5c;
+    --excel-border: #edebe9;
+    --excel-error: #a80000;
+
+    background: var(--excel-bg);
+}
+
+/* =========================
+   TOOLBAR (TOP BAR)
+========================= */
+.excel-page .excel-toolbar {
+    --background: var(--excel-primary);
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* =========================
+   SEGMENT (TAB STYLE EXCEL)
+========================= */
+.excel-page ion-segment {
+    margin: 16px 0 22px;
+    --background: var(--excel-card-bg);
+    border-radius: 12px;
+    padding: 4px;
+    border: 1px solid var(--excel-border);
+}
+
+.excel-page ion-segment-button {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--excel-muted);
+    border-radius: 10px;
+}
+
+.excel-page ion-segment-button.segment-button-checked {
+    background: var(--excel-primary-soft);
+    color: var(--excel-primary);
+    box-shadow: inset 0 0 0 1px var(--excel-primary);
+}
+
+/* =========================
+   CARD (FORM CONTAINER)
+========================= */
+.excel-page .excel-card {
+    border-radius: 14px;
+    background: var(--excel-card-bg);
+    border: 1px solid var(--excel-border);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    margin-bottom: 24px;
+}
+
+.excel-page .excel-card h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--excel-primary);
+    margin-bottom: 16px;
+}
+
+/* =========================
+   FORM ITEMS
+========================= */
+.excel-page .excel-item {
+    margin-bottom: 14px;
+}
+
+.excel-page ion-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--excel-muted);
+}
+
+.excel-page ion-input,
+.excel-page ion-datetime {
+    --background: #ffffff;
+    border-radius: 8px;
+    margin-top: 6px;
+    padding-left: 12px;
+    border: 1px solid var(--excel-border);
+    font-weight: 500;
+    color: var(--excel-text);
+}
+
+/* FOCUS (Excel input feel) */
+.excel-page ion-input.ion-focused,
+.excel-page ion-datetime.ion-focused {
+    border-color: var(--excel-primary);
+    box-shadow: 0 0 0 2px rgba(33, 115, 70, 0.15);
+}
+
+/* =========================
+   BUTTONS (EXCEL COMMAND BAR)
+========================= */
+.excel-page .excel-button {
+    margin-top: 18px;
+    height: 44px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+
+    --background: var(--excel-primary);
+    --background-hover: var(--excel-primary-hover);
+    --border-radius: 8px;
+}
+
+/* =========================
+   LIST (TABLE-LIKE)
+========================= */
+.excel-page .excel-list ion-item {
+    border-radius: 8px;
+    margin-bottom: 6px;
+    --background: #ffffff;
+    border: 1px solid var(--excel-border);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--excel-text);
+}
+
+.excel-page .excel-list ion-item:hover {
+    background: var(--excel-primary-soft);
+}
+
+/* =========================
+   DIVIDER
+========================= */
+.excel-page ion-item-divider {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--excel-muted);
+    background: transparent;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   MODAL
+========================= */
+.excel-page ion-modal {
+    --border-radius: 16px;
+}
+
+/* =========================
+   CENTER
+========================= */
+.excel-page .excel-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+/* =========================
+   TOAST & LOADING
+========================= */
+.excel-page ion-toast[color="danger"] {
+    --background: var(--excel-error);
+}
+
+.excel-page ion-loading {
+    --spinner-color: var(--excel-primary);
+}

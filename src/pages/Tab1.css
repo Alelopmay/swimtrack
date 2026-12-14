@@ -1,0 +1,246 @@
+
+/* ========================================================= */
+/* SCOPE EXCLUSIVO DE TAB1 – NO AFECTA OTROS TABS            */
+/* ========================================================= */
+.tab1-page {
+  --federation-dark: #002147;
+  --federation-mid: #003B73;
+  --federation-accent: #0072CE;
+  --federation-light: #E8F2FF;
+  --line-soft: #D6E1F0;
+  --card-bg: rgba(255,255,255,0.92);
+}
+
+/* ========================================================= */
+/* FONDO AZUL COMPLETO                                       */
+/* ========================================================= */
+.tab1-page ion-content {
+  --background: none;
+  background: linear-gradient(
+    180deg,
+    #002147 0%,
+    #003B73 40%,
+    #004A9F 100%
+  );
+}
+
+/* ========================================================= */
+/* ÁREA SUPERIOR – FILTROS STICKY                           */
+/* ========================================================= */
+.tab1-page .sticky-container {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 12px;
+  backdrop-filter: blur(6px);
+  background: linear-gradient(
+    180deg,
+    #002147 0%,
+    #003B73 100%
+  ) !important;
+  border-bottom: 3px solid var(--federation-accent);
+}
+
+/* ========================================================= */
+/* SELECTOR – TARJETA CLUB                                   */
+/* ========================================================= */
+.tab1-page .selector-card {
+  --background: #002147 !important;
+  background: #002147 !important;
+  --color: #ffffff !important;
+  padding: 6px 10px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #004a9f;
+}
+
+.tab1-page .selector-card ion-label {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.tab1-page .selector-card ion-select {
+  --color: #ffffff !important;
+  --placeholder-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+.tab1-page .selector-card ion-select::part(text) {
+  color: #ffffff !important;
+}
+
+.tab1-page .selector-card ion-select::part(icon) {
+  color: #ffffff !important;
+}
+
+/* ========================================================= */
+/* DESPLEGABLE DE CLUBES – FONDO AZUL Y LETRAS BLANCAS       */
+/* ========================================================= */
+ion-popover.club-popover {
+  --background: #002147 !important;
+  --color: #ffffff !important;
+  --width: 250px;
+}
+
+ion-popover.club-popover::part(content) {
+  background: #002147 !important;
+  border: 1px solid #0072CE;
+  border-radius: 12px;
+}
+
+ion-popover.club-popover ion-list {
+  background: #002147 !important;
+  padding: 4px 0;
+}
+
+ion-popover.club-popover ion-item {
+  --background: #002147 !important;
+  --background-hover: #003B73 !important;
+  --background-focused: #003B73 !important;
+  --color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+ion-popover.club-popover ion-label {
+  color: #ffffff !important;
+}
+
+ion-popover.club-popover ion-radio {
+  --color: #ffffff;
+  --color-checked: #0072CE;
+}
+
+/* ========================================================= */
+/* BUSCADOR – SEARCHBAR AZUL                                 */
+/* ========================================================= */
+.tab1-page ion-searchbar {
+  --background: #002a5a !important;
+  --color: #ffffff !important;
+  --icon-color: #ffffff !important;
+  --placeholder-color: #cdd8ff !important;
+  border-radius: 12px !important;
+  border: 2px solid #003b73;
+}
+
+.tab1-page ion-searchbar .searchbar-input {
+  background: #002a5a !important;
+  color: #ffffff !important;
+}
+
+/* ========================================================= */
+/* SCROLL INVISIBLE Y ELEGANTE                               */
+/* ========================================================= */
+.tab1-page .scroll-area {
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.tab1-page .scroll-area::-webkit-scrollbar {
+  width: 0;
+}
+
+.tab1-page .scroll-area {
+  scrollbar-width: none;
+}
+
+/* ========================================================= */
+/* TABLA ESCRITORIO                                          */
+/* ========================================================= */
+.tab1-page .table-desktop {
+  display: block;
+}
+
+.tab1-page .swimmer-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.96);
+}
+
+/* Cabecera */
+.tab1-page .swimmer-table th {
+  background: var(--federation-dark);
+  color: #ffffff;
+  padding: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  font-size: 0.92rem;
+}
+
+/* Filas alternas */
+.tab1-page .swimmer-table tbody tr:nth-child(even) {
+  background: var(--federation-light);
+}
+
+/* Celdas */
+.tab1-page .swimmer-table td {
+  padding: 13px;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.95rem;
+}
+
+/* Hover elegante */
+.tab1-page .swimmer-table tbody tr:hover {
+  background: #d7e8ff !important;
+  transition: 0.25s ease;
+}
+
+/* Botones tabla */
+.tab1-page .action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.tab1-page .action-buttons ion-button {
+  --background: var(--federation-accent);
+  --background-hover: #005fa8;
+  --border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ========================================================= */
+/* TARJETAS MÓVIL                                            */
+/* ========================================================= */
+.tab1-page .cards-mobile {
+  display: none;
+}
+
+.tab1-page .swimmer-card {
+  background: var(--card-bg);
+  border-left: 6px solid var(--federation-accent);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  margin-bottom: 16px;
+  padding: 8px;
+}
+
+.tab1-page .card-title {
+  font-size: 1.2rem;
+  color: var(--federation-dark);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Botones en tarjetas */
+.tab1-page .btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ========================================================= */
+/* RESPONSIVE – OCULTAR TABLA EN MÓVIL                       */
+/* ========================================================= */
+@media (max-width: 900px) {
+  .tab1-page .table-desktop {
+    display: none;
+  }
+
+  .tab1-page .cards-mobile {
+    display: block;
+  }
+}

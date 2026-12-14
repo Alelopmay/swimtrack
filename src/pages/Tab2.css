@@ -1,0 +1,141 @@
+/* ========================================================= */
+/* 🎨 PALETA OFICIAL – ESTILO FEDERACIÓN                    */
+/* ========================================================= */
+:root {
+  --federation-dark: #002147;       /* Azul profundo institucional */
+  --federation-mid: #003B73;        /* Azul medio */
+  --federation-accent: #0072CE;     /* Azul acento profesional */
+  --federation-light: #E8F2FF;      /* Azul muy claro */
+  --white: #ffffff;
+}
+
+/* ========================================================= */
+/* 🌊 FONDO DEL TAB                                          */
+/* ========================================================= */
+ion-content {
+  --background: none;
+  background: linear-gradient(180deg, #002147, #003B73 40%, #004A9F 100%);
+  padding: 16px !important;
+}
+
+/* ========================================================= */
+/* 🟦 TARJETAS DE COMPETICIONES                              */
+/* ========================================================= */
+.meet-card {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 2px solid var(--white);
+  border-radius: 18px !important;
+  backdrop-filter: blur(6px);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+
+  box-shadow:
+    0 4px 0px rgba(0, 0, 0, 0.45),
+    0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.meet-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 6px 0px rgba(0, 0, 0, 0.55),
+    0 10px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* ========================================================= */
+/* 📝 TEXTO DE LAS TARJETAS                                  */
+/* ========================================================= */
+.meet-card h2 {
+  color: var(--white) !important;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
+
+.meet-card p {
+  color: var(--white) !important;
+  font-size: 15px;
+}
+
+.meet-card ion-icon {
+  color: var(--white) !important;
+}
+
+/* ========================================================= */
+/* 🟡 MENSAJE “SIN DATOS”                                    */
+/* ========================================================= */
+.no-meets {
+  color: var(--federation-light);
+  text-align: center;
+  font-size: 17px;
+  margin-top: 30px;
+}
+
+/* ========================================================= */
+/* 🔍 CONTENEDOR DE FILTROS                                  */
+/* ========================================================= */
+.filters-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  margin-top: 10px;
+}
+
+/* ========================================================= */
+/* 🔎 INPUTS DE BÚSQUEDA (MEJORA VISUAL TOTAL)               */
+/* ========================================================= */
+.filter-input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff !important;
+  font-size: 15px;
+
+  backdrop-filter: blur(6px);
+
+  box-shadow:
+    inset 0 0 6px rgba(255, 255, 255, 0.15),
+    0 3px 8px rgba(0, 0, 0, 0.25);
+
+  transition: 0.2s ease;
+}
+
+.filter-input::placeholder {
+  color: #d4e6ff;
+  opacity: 0.9;
+}
+
+.filter-input:focus {
+  border-color: var(--federation-accent);
+  outline: none;
+
+  box-shadow:
+    inset 0 0 10px rgba(255, 255, 255, 0.25),
+    0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* ========================================================= */
+/* 📱 MODO MÓVIL – FILTROS EN VERTICAL                       */
+/* ========================================================= */
+@media (max-width: 768px) {
+  .filters-container {
+    flex-direction: column !important;
+  }
+
+  .filter-input {
+    width: 100%;
+  }
+}
+
+/* ========================================================= */
+/* 🖥️ MODO PC – FILTROS EN HORIZONTAL                        */
+/* ========================================================= */
+@media (min-width: 769px) {
+  .filters-container {
+    flex-direction: row !important;
+  }
+
+  .filter-input {
+    max-width: 300px;
+  }
+}

@@ -1,0 +1,311 @@
+
+/* ============================================================
+   TAB 5 - IMPORTAR LENEX
+   Diseño limpio, azul institucional y alto contraste
+============================================================ */
+
+.tab5-page {
+  --azul-oscuro: #002147;
+  --azul-medio: #003b73;
+  --azul-acento: #0072ce;
+  --azul-claro: #eaf4ff;
+  --fondo: #f3f7fc;
+  --texto: #172b42;
+  --texto-secundario: #52657a;
+  --borde: #d5e1ee;
+}
+
+/* ============================================================
+   FONDO GENERAL
+============================================================ */
+
+.tab5-page ion-content {
+  --background: #f3f7fc;
+  color: var(--texto);
+}
+
+/* ============================================================
+   CABECERA
+============================================================ */
+
+.tab5-page ion-toolbar {
+  --background: var(--azul-oscuro);
+  --color: #ffffff;
+}
+
+.tab5-page ion-title {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+/* ============================================================
+   TARJETAS
+============================================================ */
+
+.tab5-page ion-card,
+.tab5-page .upload-box,
+.tab5-page .options-card {
+  background: #ffffff;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 33, 71, 0.09);
+  margin: 16px 0;
+}
+
+.tab5-page ion-card-header {
+  padding-bottom: 8px;
+}
+
+.tab5-page ion-card-title,
+.tab5-page .section-title {
+  color: var(--azul-oscuro);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+/* ============================================================
+   CONTENIDO DE LAS TARJETAS
+============================================================ */
+
+.tab5-page ion-card-content {
+  color: var(--texto);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.tab5-page ion-card-content p {
+  color: var(--texto);
+  margin: 10px 0;
+}
+
+.tab5-page ion-card-content b {
+  color: var(--azul-oscuro);
+  font-weight: 750;
+}
+
+/* ============================================================
+   ION ITEM
+============================================================ */
+
+.tab5-page ion-item {
+  --background: #f5f9ff;
+  --color: var(--texto);
+  --border-color: var(--borde);
+  --border-radius: 10px;
+  --highlight-color-focused: var(--azul-acento);
+
+  margin: 12px 0;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+}
+
+.tab5-page ion-item ion-label {
+  color: var(--texto) !important;
+  font-weight: 650;
+}
+
+/* ============================================================
+   SELECTORES
+============================================================ */
+
+.tab5-page ion-select {
+  --color: var(--azul-oscuro);
+  --placeholder-color: var(--texto-secundario);
+  font-weight: 700;
+  max-width: 65%;
+}
+
+.tab5-page ion-select::part(text) {
+  color: var(--azul-oscuro);
+}
+
+.tab5-page ion-select::part(icon) {
+  color: var(--azul-acento);
+  opacity: 1;
+}
+
+/* ============================================================
+   POPOVER DE LOS SELECTORES
+   Se aplica a los desplegables de esta pantalla
+============================================================ */
+
+ion-popover.tab5-select-popover {
+  --background: #ffffff;
+  --color: #172b42;
+}
+
+ion-popover.tab5-select-popover ion-content,
+ion-popover.tab5-select-popover ion-list {
+  --background: #ffffff;
+  background: #ffffff;
+}
+
+ion-popover.tab5-select-popover ion-item {
+  --background: #ffffff;
+  --color: #172b42;
+  --background-hover: #eaf4ff;
+  --background-focused: #eaf4ff;
+}
+
+ion-popover.tab5-select-popover ion-label {
+  color: #172b42 !important;
+}
+
+/* ============================================================
+   SELECTOR DE ARCHIVOS
+============================================================ */
+
+.tab5-page input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0 18px;
+  border: 2px dashed var(--azul-acento);
+  border-radius: 12px;
+  background: #f0f7ff;
+  color: var(--texto);
+  font-size: 0.95rem;
+}
+
+.tab5-page input[type="file"]::file-selector-button {
+  background: var(--azul-oscuro);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-right: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tab5-page input[type="file"]::file-selector-button:hover {
+  background: var(--azul-acento);
+}
+
+/* ============================================================
+   BOTONES
+============================================================ */
+
+.tab5-page ion-button {
+  --border-radius: 10px;
+  font-weight: 750;
+  letter-spacing: 0.2px;
+  margin-top: 10px;
+}
+
+.tab5-page ion-button:not([color="success"]) {
+  --background: var(--azul-acento);
+  --background-hover: #005da8;
+  --color: #ffffff;
+}
+
+.tab5-page ion-button[color="success"] {
+  --background: #16834a;
+  --background-hover: #116b3c;
+  --color: #ffffff;
+}
+
+.tab5-page ion-button[disabled] {
+  opacity: 0.55;
+}
+
+/* ============================================================
+   RESULTADO DE IMPORTACIÓN
+============================================================ */
+
+.tab5-page .result-box {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #eaf4ff;
+  border: 1px solid #b9d8f5;
+  color: #002147;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.tab5-page ion-text {
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   LISTA DE CLUBES
+============================================================ */
+
+.tab5-page ion-list {
+  background: transparent;
+  padding: 0;
+}
+
+.tab5-page ion-list ion-item {
+  --background: #f5f9ff;
+  --color: #172b42;
+  margin: 8px 0;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+}
+
+.tab5-page ion-list ion-label {
+  color: #172b42 !important;
+  font-weight: 600;
+}
+
+/* ============================================================
+   LOADING
+============================================================ */
+
+.tab5-page .loading-box {
+  margin-top: 26px;
+  text-align: center;
+  color: var(--azul-oscuro);
+  font-weight: 700;
+}
+
+.tab5-page ion-spinner {
+  color: var(--azul-acento);
+}
+
+/* ============================================================
+   ION LOADING
+============================================================ */
+
+ion-loading {
+  --background: #ffffff;
+  --color: #002147;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (min-width: 900px) {
+  .tab5-page ion-card,
+  .tab5-page .upload-box,
+  .tab5-page .options-card {
+    max-width: 850px;
+    margin: 22px auto;
+  }
+
+  .tab5-page ion-content {
+    --padding-start: 24px;
+    --padding-end: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .tab5-page ion-card-content {
+    padding: 14px;
+  }
+
+  .tab5-page ion-card-title {
+    font-size: 1.1rem;
+  }
+
+  .tab5-page ion-select {
+    max-width: 60%;
+  }
+}

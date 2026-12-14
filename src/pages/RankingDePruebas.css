@@ -1,0 +1,176 @@
+/* ============================
+   THEME GENERAL / BACKGROUND
+============================ */
+.ranking-page {
+  height: 100vh;
+  --background: none;
+}
+
+/* 🔥 CONTENIDO SCROLLEABLE */
+.ranking-content {
+  background: linear-gradient(180deg, #002147 0%, #003B73 40%, #004A9F 100%);
+  padding: 22px;
+  color: #ffffff;
+
+  height: 100%;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+/* ============================
+   HERO
+============================ */
+.ranking-hero {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.ranking-title {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.ranking-subtitle {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: #d8eefd;
+}
+
+/* ============================
+   SEARCH
+============================ */
+.search-wrap {
+  width: 320px;
+  max-width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 2px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: #ffffff;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #76b6ff;
+}
+
+/* ============================
+   LOADING / EMPTY
+============================ */
+.loading-block,
+.empty-block {
+  text-align: center;
+  margin: 30px 0;
+  color: #e6f4ff;
+}
+
+/* ============================
+   TABLE DESKTOP
+============================ */
+.table-desktop-wrapper {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin-top: 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  padding: 6px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+/* Table */
+.ranking-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+  background: rgba(255,255,255,0.98);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Head sticky */
+.ranking-table thead th {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(90deg, #002147, #003B73);
+  color: white;
+  padding: 14px 12px;
+  font-size: 13px;
+}
+
+/* Body */
+.ranking-table tbody tr {
+  transition: background 0.2s, transform 0.15s;
+}
+
+.ranking-table tbody tr:hover {
+  background: rgba(3,58,110,0.05);
+  transform: translateY(-2px);
+}
+
+.ranking-table td {
+  padding: 14px 12px;
+}
+
+/* ============================
+   RANK
+============================ */
+.rank-circle {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  background: linear-gradient(180deg,#e6f7ff,#cfeeff);
+}
+
+.rank-circle.top {
+  background: linear-gradient(180deg,#ffd27a,#ff9f3a);
+}
+
+/* ============================
+   MOBILE CARDS
+============================ */
+.cards-mobile {
+  display: none;
+  margin-top: 12px;
+  gap: 12px;
+}
+
+.swimmer-card {
+  background: rgba(255,255,255,0.98);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* ============================
+   SCROLLBAR (DESKTOP)
+============================ */
+.ranking-content::-webkit-scrollbar {
+  width: 10px;
+}
+
+.ranking-content::-webkit-scrollbar-thumb {
+  background: #015c92;
+  border-radius: 8px;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 900px) {
+  .table-desktop-wrapper { display: none; }
+  .cards-mobile { display: flex; flex-direction: column; }
+  .ranking-title { font-size: 22px; }
+}

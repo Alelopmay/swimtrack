@@ -1,0 +1,131 @@
+.excel-page {
+    background: #f3f7f5;
+}
+
+/* TITULO */
+.excel-title {
+    margin-bottom: 4px;
+}
+
+.excel-date {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* FILTROS */
+.excel-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.excel-filters select {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* CONTENEDOR */
+.excel-container {
+    border: 1px solid #c6c6c6;
+    border-radius: 6px;
+    overflow-x: auto;
+    background: white;
+}
+
+/* HEADER */
+.excel-header {
+    display: grid;
+    background: #217346;
+    color: white;
+    font-weight: 600;
+}
+
+.header-cell {
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* FILAS */
+.excel-row {
+    display: grid;
+    font-size: 13px;
+}
+
+.excel-row:nth-child(even) {
+    background: #f3f7f5;
+}
+
+.excel-row:hover {
+    background: #e7f3ee;
+}
+
+/* CELDAS */
+.excel-cell {
+    padding: 6px 8px;
+    border-right: 1px solid #d0d0d0;
+    border-bottom: 1px solid #d0d0d0;
+    display: flex;
+    align-items: center;
+}
+
+.excel-center {
+    justify-content: center;
+}
+
+/* INPUTS */
+.excel-cell input,
+.excel-cell select {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 13px;
+}
+
+.excel-cell input:focus,
+.excel-cell select:focus {
+    background: #fff;
+    box-shadow: inset 0 0 0 1px #217346;
+    border-radius: 3px;
+}
+
+/* PRUEBAS */
+.excel-pruebas {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.excel-prueba {
+    display: flex;
+    align-items: center;
+    background: #e7f3ee;
+    border-radius: 4px;
+    padding: 2px 4px;
+}
+
+.excel-prueba input {
+    width: 110px;
+}
+
+.excel-prueba button {
+    border: none;
+    background: transparent;
+    color: #b00020;
+    cursor: pointer;
+}
+
+/* BOTON + */
+.excel-add {
+    border: none;
+    background: #217346;
+    color: white;
+    border-radius: 4px;
+    padding: 0 6px;
+    cursor: pointer;
+}
+
+.excel-add:hover {
+    background: #1a5e38;
+}

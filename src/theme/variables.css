@@ -1,2 +1,14 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+:root {
+  --ion-background-color: #001a33;
+  --ion-background-color-rgb: 0, 26, 51;
+}
+
+
+ion-tab-bar {
+  --background: #001a33;
+}
+
+ion-tab-button {
+  --color: #ffffff;              /* icono + texto normal */
+  --color-selected: #055bdc;     /* icono seleccionado (verde opcional) */
+}
