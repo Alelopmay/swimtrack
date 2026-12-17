@@ -1,6 +1,5 @@
-
 export const environment = {
   production: true,
-  api: '',
+  api: 'https://swimtrack-backend-gap6.onrender.com',
   fotos: ''
 };
