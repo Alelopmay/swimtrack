@@ -1,5 +1,7 @@
+import { environment } from '../environments/environment';
+
 class ResultService {
-    apiUrl = "http://localhost:8080/results";
+    apiUrl = `${environment.api}/results`;
 
     // 1) Resultado por ID
     async getResult(resultId) {

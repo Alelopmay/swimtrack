@@ -1,12 +1,17 @@
+
+import { environment } from '../environments/environment';
+
 class SwimmerService {
-    apiUrl = "http://localhost:8080/api/swimmers";
+    apiUrl = `${environment.api}/api/swimmers`;
 
     // Obtener todos los nadadores
     async getSwimmers() {
         const response = await fetch(this.apiUrl);
 
         if (!response.ok) {
-            throw new Error("Error al obtener nadadores: " + response.statusText);
+            throw new Error(
+                "Error al obtener nadadores: " + response.statusText
+            );
         }
 
         return response.json();
@@ -17,28 +22,32 @@ class SwimmerService {
         const response = await fetch(`${this.apiUrl}/${id}`);
 
         if (!response.ok) {
-            throw new Error("Error al obtener nadador: " + response.statusText);
+            throw new Error(
+                "Error al obtener nadador: " + response.statusText
+            );
         }
 
         return response.json();
     }
+
+    // Obtener nadadores por club
     async getSwimmersByClub() {
-        const clubName = "C.N. Montilla";  // <-- nombre exacto de la BD
+        const clubName = "C.N. Montilla";
 
         const response = await fetch(
             `${this.apiUrl}/club/${encodeURIComponent(clubName)}`
         );
 
         if (!response.ok) {
-            throw new Error("Error al obtener nadadores: " + response.statusText);
+            throw new Error(
+                "Error al obtener nadadores: " + response.statusText
+            );
         }
 
         return response.json();
     }
-
-    
 }
 
-// 👉 Exportamos instancia única
 const swimmerService = new SwimmerService();
+
 export default swimmerService;

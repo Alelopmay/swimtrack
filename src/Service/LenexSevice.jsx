@@ -1,5 +1,5 @@
 class LenexService {
-    baseUrl = "http://localhost:8080/api/lenex";
+    baseUrl = `${environment.api}/api//lenex`;
 
     async previewFile(file) {
         const formData = new FormData();
