@@ -1,3 +1,4 @@
+import { environment } from "../environments/environment";
 class MeetService {
     apiUrl = `${environment.api}/api/meets`;
 

@@ -1,3 +1,4 @@
+import { environment } from "../environments/environment";
 class NadadorCompeticionExcelService {
     apiUrl = `${environment.api}/api/nadadores-competicion`;
 

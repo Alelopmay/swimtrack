@@ -1,3 +1,4 @@
+import { environment } from "../environments/environment";
 class LenexService {
     baseUrl = `${environment.api}/api//lenex`;
 

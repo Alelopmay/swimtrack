@@ -1,4 +1,4 @@
-// src/Service/BaseService.ts
+import { environment } from "../environments/environment";// src/Service/BaseService.ts
 export default class BaseService<T> {
     constructor(protected apiUrl: string) { }
 

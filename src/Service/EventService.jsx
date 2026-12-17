@@ -1,4 +1,5 @@
 // src/Service/EventService.ts
+import { environment } from "../environments/environment";
 class EventService {
     apiUrl = `${environment.api}/events`;
 
