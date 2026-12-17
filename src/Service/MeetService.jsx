@@ -1,5 +1,5 @@
 class MeetService {
-    apiUrl = "http://localhost:8080/api/meets";
+    apiUrl = `${environment.api}/api/meets`;
 
     async getAllMeets() {
         const response = await fetch(this.apiUrl);

@@ -1,5 +1,7 @@
+import { environment } from '../environments/environment';
+
 class NadadorPruebaExcelService {
-    apiUrl = "http://localhost:8080/api/nadadores-pruebas";
+    apiUrl = `${environment.api}/api/nadadores-pruebas`;
 
     async getAll() {
         const res = await fetch(this.apiUrl);

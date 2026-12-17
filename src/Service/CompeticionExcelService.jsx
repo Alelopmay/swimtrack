@@ -1,5 +1,5 @@
 class CompeticionExcelService {
-    apiUrl = "http://localhost:8080/api/competiciones";
+    apiUrl = `${environment.api}/api/competiciones`;
 
     async getAll() {
         const res = await fetch(this.apiUrl);

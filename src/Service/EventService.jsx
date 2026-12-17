@@ -1,6 +1,6 @@
 // src/Service/EventService.ts
 class EventService {
-    apiUrl = "http://localhost:8080/events";
+    apiUrl = `${environment.api}/events`;
 
     async getEventsBySwimmer(swimmerId) {
         const response = await fetch(`${this.apiUrl}/full/${swimmerId}`);
