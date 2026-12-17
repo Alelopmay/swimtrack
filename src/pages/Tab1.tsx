@@ -1,5 +1,6 @@
 
 import { useState, useMemo } from "react";
+import { environment } from "../environments/environment";
 import {
   IonPage,
   IonHeader,
@@ -63,7 +64,7 @@ const Tab1: React.FC = () => {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:8080/api/swimmers");
+      const response = await fetch(`${environment.api}/api/swimmers`);
 
       if (!response.ok) {
         throw new Error("Error al obtener nadadores");
