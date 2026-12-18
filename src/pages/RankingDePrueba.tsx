@@ -197,36 +197,38 @@ const RankingDePrueba: React.FC = () => {
                     </div>
                 )}
 
-                {!loading && filteredSwimmers.length > 0 && (
-                    <div className="table-desktop-wrapper">
-                        <table className="ranking-table">
-                            <thead>
-                                <tr>
-                                    <th>Puesto</th>
-                                    <th>Nombre</th>
-                                    <th>Sexo</th>
-                                    <th>Tiempo</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                {filteredSwimmers.map((s, idx) => (
-                                    <tr key={s.externalId ?? idx}>
-                                        <td>
-                                            <div className={`rank-circle ${s.rank <= 3 ? "top" : ""}`}>
-                                                {s.rank}
-                                            </div>
-                                        </td>
-                                        <td>
-                                            <strong>{s.firstname} {s.lastname}</strong>
-                                        </td>
-                                        <td>{s.gender}</td>
-                                        <td>{s.swimTime ?? s.time ?? "—"}</td>
-                                    </tr>
-                                ))}
-                            </tbody>
-                        </table>
-                    </div>
-                )}
+                
+{!loading && filteredSwimmers.length > 0 && (
+    <div className="table-desktop-wrapper">
+        <table className="ranking-table">
+            <thead>
+                <tr>
+                    <th>Puesto</th>
+                    <th>Nombre</th>
+                    <th>Sexo</th>
+                    <th>Tiempo</th>
+                </tr>
+            </thead>
+            <tbody>
+                {filteredSwimmers.map((s, idx) => (
+                    <tr key={s.externalId ?? idx}>
+                        <td>
+                            <div className={`rank-circle ${s.rank <= 3 ? "top" : ""}`}>
+                                {s.rank}
+                            </div>
+                        </td>
+                        <td>
+                            <strong>{s.firstname} {s.lastname}</strong>
+                        </td>
+                        <td>{s.gender}</td>
+                        <td>{s.swimTime ?? s.time ?? "—"}</td>
+                    </tr>
+                ))}
+            </tbody>
+        </table>
+    </div>
+)}
+
             </IonContent>
         </IonPage>
     );
