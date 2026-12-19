@@ -169,8 +169,23 @@
 /* ============================
    RESPONSIVE
 ============================ */
+
 @media (max-width: 900px) {
-  .table-desktop-wrapper { display: none; }
-  .cards-mobile { display: flex; flex-direction: column; }
-  .ranking-title { font-size: 22px; }
+  .table-desktop-wrapper {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .ranking-table {
+    min-width: 550px;
+  }
+
+  .ranking-title {
+    font-size: 22px;
+  }
+
+  .ranking-content {
+    padding: 12px;
+  }
 }
